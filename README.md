@@ -1,16 +1,16 @@
 # BsonLite Console 0.3.0
 
-A Windows database GUI, query console and terminal CLI for [BsonLite](https://bsonlite.com/), the portable MongoDB-based local database for Node.js. **Start your BsonLite app, open Console, and click Connect.**
+**BsonLite Console is the Windows desktop app and optional terminal CLI for BsonLite.** Browse collections, inspect BSON documents and run queries against your local database.
 
-[Desktop downloads](https://bsonlite.com/console.html) · [Getting started](START_HERE.md) · [Build guide](BUILDING.md) · [Discord](https://discord.gg/vSRMRPYqs)
+[Official website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Downloads](https://bsonlite.com/download.html) · [Console installer](https://bsonlite.com/console.html)
+
+**Start your BsonLite app, open Console, and click Connect.** See [Getting started](START_HERE.md) or the [Build guide](BUILDING.md) for setup instructions.
 
 ## Product names
 
-- **BsonLite** is the database, available as `BsonLite.cjs`.
+- **BsonLite** is the portable MongoDB-based local database for Node.js on Windows, available as `BsonLite.cjs`.
 - **`bsonlite-sdk`** is the npm package for BsonLite.
 - **BsonLite Console** is the desktop GUI and terminal CLI.
-
-[Support BsonLite](https://buymeacoffee.com/bsonlite) · [Website downloads](https://bsonlite.com/download.html)
 
 ## Choose a download
 
@@ -169,6 +169,7 @@ See [BUILDING.md](BUILDING.md) for clean builds, optional UI/integration tests, 
 
 - [BsonLite](https://github.com/MohammadAtikurRahman/BsonLite): core BsonLite and engine integration.
 - [npm package repository](https://github.com/MohammadAtikurRahman/Bsonlite-SDK): the `bsonlite-sdk` npm distribution.
-- [Community Discord](https://discord.gg/vSRMRPYqs): questions, examples and feedback.
+- [Community Discord](https://discord.gg/vSRMRPYqs) for questions, examples and feedback.
+- [Support BsonLite](https://buymeacoffee.com/bsonlite).
 
 The project's MIT license applies to this tool. Electron, Chromium, the MongoDB Node.js driver and their dependencies retain their own licenses/notices. The native BsonLite engine and BsonLite are not bundled with this viewer.
