@@ -2,7 +2,7 @@
 
 Download the desktop software from the [BsonLite Console page](https://bsonlite.com/console.html), or build it using [BUILDING.md](BUILDING.md).
 
-For Console 0.3.0, run `BsonLite-Console-Setup-0.3.0-Windows-x64.exe` once. Open **BsonLite Console** from its desktop icon or the Start Menu afterwards. Setup includes the desktop runtime. To uninstall, choose **BsonLite Console** in Windows Settings → Apps or Control Panel → Programs and Features.
+For Console 0.3.1, run `BsonLite-Console-Setup-0.3.1-Windows-x64.exe` once. Open **BsonLite Console** from its desktop icon or the Start Menu afterwards. Setup includes the desktop runtime. To uninstall, choose **BsonLite Console** in Windows Settings → Apps or Control Panel → Programs and Features.
 
 Start an application using the integrated BsonLite and `await BsonLite.connect()`. Open Console, select the discovered application and click Connect. With several running apps, choose the one you want. BsonLite does not open the GUI itself.
 

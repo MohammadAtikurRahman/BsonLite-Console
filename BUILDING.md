@@ -20,7 +20,7 @@ Build the single offline Windows x64 setup installer:
 npm run build:win
 ```
 
-Output: `release/BsonLite-Console-Setup-0.3.0-Windows-x64.exe`. Filenames follow the version in `package.json`. Upload/distribute just this `.exe`. The first build downloads Electron and packaging tools; the finished setup embeds the GUI and all its runtime files, so users do not need Node.js or an internet download during installation.
+Output: `release/BsonLite-Console-Setup-0.3.1-Windows-x64.exe`. Filenames follow the version in `package.json`. Upload/distribute just this `.exe`. The first build downloads Electron and packaging tools; the finished setup embeds the GUI and all its runtime files, so users do not need Node.js or an internet download during installation.
 
 Setup installs for the current Windows account without elevation. It creates desktop and Start Menu shortcuts named **BsonLite Console**, repairs a missing desktop shortcut on reinstall and registers **BsonLite Console** in Settings/Control Panel for uninstall. The application, shortcuts, installer and uninstaller use the included multi-size icon. The application opens after an interactive install. Repeated launches focus the existing window.
 
@@ -44,7 +44,7 @@ Create a tarball without publishing:
 
 ```powershell
 npm pack --ignore-scripts --pack-destination .
-npm install -g .\bsonlite-cli-0.3.0.tgz
+npm install -g .\bsonlite-cli-0.3.1.tgz
 bsonlite
 ```
 

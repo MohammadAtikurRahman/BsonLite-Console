@@ -65,7 +65,24 @@ async function main(){
     await page.locator('#query').fill('db.users.find({active: true}).limit(3)');await page.locator('#run').click();await page.waitForFunction(()=>document.getElementById('output').classList.contains('has-result')&&!document.body.classList.contains('busy'));
     await page.locator('#filter').fill('{}');await page.locator('#find').click();await page.waitForFunction(()=>document.querySelectorAll('tr[data-row]').length===25&&!document.body.classList.contains('busy'));
     await page.evaluate(()=>document.getElementById('toast').hidden=true);
+    // Preview only the synthetic database, without its temporary discovery token.
+    const screenshotURL=await page.locator('#uri').inputValue();
+    await page.locator('#uri').evaluate(input=>{input.value='bsonlite://127.0.0.1:27017/demo#example';});
     await page.screenshot({path:path.join(__dirname,'../test-output/connected.png')});
+    await page.locator('#uri').evaluate((input,url)=>{input.value=url;},screenshotURL);
+    await page.keyboard.press('Control+/');
+    assert(await page.locator('#console').isHidden());
+    await page.keyboard.press('Control+/');
+    assert(await page.locator('#console').isVisible());
+    await page.locator('#consoleResize').focus();
+    await page.keyboard.press('Home');
+    const smallHeight=await page.locator('#console').evaluate(el=>el.offsetHeight);
+    await page.keyboard.press('ArrowUp');
+    assert.equal(await page.locator('#console').evaluate(el=>el.offsetHeight),smallHeight+20);
+    await page.keyboard.press('Enter');
+    await page.locator('#query').fill('db.users\n.find({})');
+    assert.equal(await page.locator('#lineNumbers').textContent(),'1\n2');
+    await page.locator('#query').fill('db.users.find({active: true}).limit(3)');
     const exported=path.join(userData,'exported.json');
     await app.evaluate(({dialog},target)=>{dialog.showSaveDialog=async()=>({canceled:false,filePath:target});},exported);
     await page.locator('#export').click();await page.waitForFunction(()=>!document.body.classList.contains('busy'));

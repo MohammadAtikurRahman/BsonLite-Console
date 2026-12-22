@@ -1,6 +1,6 @@
 {
   "name": "bsonlite-cli",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "BsonLite desktop database browser and terminal console with connection URLs",
   "author": "Md. Atikur Rahman",
   "license": "MIT",

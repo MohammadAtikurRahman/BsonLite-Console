@@ -1,4 +1,6 @@
-# BsonLite Console 0.3.0
+# BsonLite Console 0.3.1
+
+The workspace now uses a compact toolbar and a resizable query panel. Press **Ctrl + /** to toggle the panel. Drag its top edge or focus the divider and use the arrow keys to resize it. Double-click the divider to reset.
 
 **BsonLite Console is the Windows desktop app and optional terminal CLI for BsonLite.** Browse collections, inspect BSON documents and run queries against your local database.
 
@@ -17,7 +19,7 @@
 | Download | Includes |
 | --- | --- |
 | `BsonLite.cjs` | Single-file BsonLite with automatic Console discovery; your app supplies Node.js. |
-| `BsonLite-Console-Setup-0.3.0-Windows-x64.exe` | Single offline Windows installer with Electron included, desktop and Start Menu shortcuts, and a Control Panel uninstall entry. |
+| `BsonLite-Console-Setup-0.3.1-Windows-x64.exe` | Single offline Windows installer with Electron included, desktop and Start Menu shortcuts, and a Control Panel uninstall entry. |
 | `bsonlite-sdk` | The npm package for BsonLite. Install it in your Node.js project with `npm i bsonlite-sdk`. |
 
 Download the installer from the [official Console page](https://bsonlite.com/console.html), or build it from this checkout. Double-click the setup file: it installs for your Windows account, creates **BsonLite Console** on the desktop and in Start, then opens it. No separate Node.js installation, external archive or online setup downloader is needed to use the installed GUI. Subsequent launches use either shortcut; launching again brings the existing window forward.
@@ -130,7 +132,7 @@ npm run cli
 To install the command globally from a locally packed tarball:
 
 ```powershell
-npm install -g ".\bsonlite-cli-0.3.0.tgz"
+npm install -g ".\bsonlite-cli-0.3.1.tgz"
 bsonlite
 ```
 
@@ -157,7 +159,7 @@ npm start
 npm run build:win
 ```
 
-The single Windows setup executable is written to `release/BsonLite-Console-Setup-0.3.0-Windows-x64.exe`. Distribute that `.exe` alone; the build output's unpacked directory is for development. Electron uses a local, sandboxed renderer with context isolation and a narrow IPC interface; database connections stay in the main process. Remote pages, renderer Node integration and navigation are disabled.
+The single Windows setup executable is written to `release/BsonLite-Console-Setup-0.3.1-Windows-x64.exe`. Distribute that `.exe` alone; the build output's unpacked directory is for development. Electron uses a local, sandboxed renderer with context isolation and a narrow IPC interface; database connections stay in the main process. Remote pages, renderer Node integration and navigation are disabled.
 
 For UI checks, run `npm run test:ui` after `npm ci` on a desktop or a configured virtual display. Playwright is pinned in the lockfile and launches Electron directly, so no browser download is required. Root-only Linux test containers can set `BSONLITE_TEST_NO_SANDBOX=1` for that test launch; this flag is not part of the production app.
 
