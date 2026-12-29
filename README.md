@@ -1,12 +1,12 @@
 # BsonLite Console 0.3.1
 
-The workspace now uses a compact toolbar and a resizable query panel. Press **Ctrl + /** to toggle the panel. Drag its top edge or focus the divider and use the arrow keys to resize it. Double-click the divider to reset.
-
 **BsonLite Console is the Windows desktop app and optional terminal CLI for BsonLite.** Browse collections, inspect BSON documents and run queries against your local database.
 
-[Official website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Downloads](https://bsonlite.com/download.html) · [Console installer](https://bsonlite.com/console.html)
+[Official BsonLite website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Console setup](https://bsonlite.com/docs/console.html) · [Windows downloads](https://bsonlite.com/download.html) · [Console installer](https://bsonlite.com/console.html)
 
 **Start your BsonLite app, open Console, and click Connect.** See [Getting started](START_HERE.md) or the [Build guide](BUILDING.md) for setup instructions.
+
+The workspace now uses a compact toolbar and a resizable query panel. Press **Ctrl + /** to toggle the panel. Drag its top edge or focus the divider and use the arrow keys to resize it. Double-click the divider to reset.
 
 ## Product names
 
